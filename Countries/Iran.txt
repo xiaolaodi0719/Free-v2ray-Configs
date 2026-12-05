@@ -3,8 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #support-url: https://t.me/raydikalx
 #profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
-# @Raydikalx — IRAN (IR) — 1 configs
+# @Raydikalx — IRAN (IR) — 4 configs
 # source: verified/ — every config passed a real proxied request in ALL L3 rounds
 # location: GeoIP (DB-IP Country Lite) on the real network address of the server
 # note: this is where the SERVER is, not necessarily where your traffic exits
-trojan://f18d6149-e214-8554-e737-f7523c8b2eea@45.131.4.118:443?sni=0403.infinityconfig4.workers.dev&type=ws&path=%2Fsync&fp=chrome#IR 🇮🇷 | @Raydikalx | 51B2BD
+vmess://eyJhZGQiOiJmdy5hbWF6aW5nd29ybGQuY2ZkIiwiYWlkIjowLCJob3N0IjoiZncuYW1hemluZ3dvcmxkLmNmZCIsImlkIjoiN2YzODI5YWUtMDFjMy00N2Y2LWE5OGItMjdlODkyNjY5MTY3IiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoyMDg3LCJwcyI6IklSIPCfh67wn4e3IHwgQFJheWRpa2FseCB8IDk5NEUwNCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=
+vmess://eyJhZGQiOiJmdy5hbWF6aW5nd29ybGQuY2ZkIiwiYWlkIjowLCJob3N0IjoiIiwiaWQiOiI3ZjM4MjlhZS0wMWMzLTQ3ZjYtYTk4Yi0yN2U4OTI2NjkxNjciLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MjA4NywicHMiOiJJUiDwn4eu8J+HtyB8IEBSYXlkaWthbHggfCAzMUQwN0QiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?encryption=none&host=&path=/WEbSOCKLET&security=none&type=ws#IR 🇮🇷 | @Raydikalx | 85E83C
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpJMmFfTlNPTmVWT2llX1h3SXY2bk5zNWFacnFGcEdnTQ@netherlandemg.zeromusix.top:6464#IR 🇮🇷 | @Raydikalx | 422138
