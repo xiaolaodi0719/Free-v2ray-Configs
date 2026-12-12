@@ -1,13 +1,13 @@
 {
   "brand": "@Raydikalx",
-  "checked_at": "2026-09-13T04:59:11.615403+00:00",
-  "checked_at_unix": 1789275551,
-  "elapsed_seconds": 23.0,
+  "checked_at": "2026-12-12T10:44:56.799488+00:00",
+  "checked_at_unix": 1797072296,
+  "elapsed_seconds": 22.2,
   "summary": {
     "total": 19,
-    "ok": 8,
+    "ok": 6,
     "empty": 0,
-    "fail": 0
+    "fail": 2
   },
   "sources": [
     {
@@ -15,20 +15,20 @@
       "tier": "light",
       "name": "base64.txt",
       "status": "ok",
-      "count": 438,
+      "count": 121,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 212
+      "latency_ms": 418
     },
     {
       "url": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
       "tier": "light",
       "name": "proxy_configs.txt",
       "status": "ok",
-      "count": 212,
+      "count": 388,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 192
+      "latency_ms": 141
     },
     {
       "url": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt",
@@ -49,30 +49,30 @@
       "tier": "light",
       "name": "server.txt",
       "status": "ok",
-      "count": 2073,
+      "count": 5517,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 250
+      "latency_ms": 846
     },
     {
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt",
       "tier": "heavy",
       "name": "V2RAY_RAW.txt",
       "status": "ok",
-      "count": 150,
+      "count": 129,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 214
+      "latency_ms": 144
     },
     {
       "url": "https://raw.githubusercontent.com/barry-far/V2ray-Config/refs/heads/main/All_Configs_base64_Sub.txt",
       "tier": "heavy",
       "name": "All_Configs_base64_Sub.txt",
       "status": "ok",
-      "count": 7884,
+      "count": 8818,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 556
+      "latency_ms": 752
     },
     {
       "url": "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no1.txt",
@@ -113,11 +113,12 @@
       "url": "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no6.txt",
       "tier": "heavy",
       "name": "v2ray_configs_no6.txt",
-      "status": "ok",
-      "count": 10,
-      "http_code": 200,
+      "status": "fail",
+      "count": 0,
+      "http_code": 404,
       "attempts": 1,
-      "latency_ms": 193
+      "latency_ms": 114,
+      "error": "HTTP 404"
     },
     {
       "url": "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no7.txt",
@@ -145,20 +146,21 @@
       "tier": "heavy",
       "name": "VPN-cat",
       "status": "ok",
-      "count": 1032,
+      "count": 143,
       "http_code": 200,
       "attempts": 1,
-      "latency_ms": 180
+      "latency_ms": 129
     },
     {
       "url": "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/refs/heads/main/config/all_configs.txt",
       "tier": "heavy",
       "name": "all_configs.txt",
-      "status": "ok",
-      "count": 7427,
-      "http_code": 200,
+      "status": "fail",
+      "count": 0,
+      "http_code": 404,
       "attempts": 1,
-      "latency_ms": 638
+      "latency_ms": 114,
+      "error": "HTTP 404"
     },
     {
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
@@ -170,142 +172,136 @@
   ],
   "converters": {
     "clash": {
-      "total": 503,
+      "total": 63,
       "by_reason": {
-        "invalid_server": 10,
-        "not_expressible": 1,
-        "unparsable": 480,
+        "invalid_server": 4,
+        "not_expressible": 3,
+        "unparsable": 44,
         "unroutable_server": 12
       },
       "by_protocol": {
-        "ss": 422,
-        "vmess": 66,
-        "trojan": 7,
-        "anytls": 3,
-        "hy2": 2,
-        "shadowsocks": 2,
-        "vless": 1
+        "vmess": 30,
+        "ss": 22,
+        "vless": 5,
+        "socks": 4,
+        "hysteria2": 1,
+        "trojan": 1
       }
     },
     "singbox": {
-      "total": 915,
+      "total": 573,
       "by_reason": {
-        "invalid_server": 10,
-        "not_expressible": 413,
-        "unparsable": 480,
+        "invalid_server": 4,
+        "not_expressible": 513,
+        "unparsable": 44,
         "unroutable_server": 12
       },
       "by_protocol": {
-        "ss": 422,
-        "vless": 378,
-        "vmess": 95,
-        "trojan": 13,
-        "anytls": 3,
-        "hy2": 2,
-        "shadowsocks": 2
+        "vless": 444,
+        "vmess": 86,
+        "ss": 22,
+        "trojan": 16,
+        "socks": 4,
+        "hysteria2": 1
       }
     }
   },
   "converters_by_category": {
     "all": {
       "clash": {
-        "total": 503,
+        "total": 63,
         "by_reason": {
-          "invalid_server": 10,
-          "not_expressible": 1,
-          "unparsable": 480,
+          "invalid_server": 4,
+          "not_expressible": 3,
+          "unparsable": 44,
           "unroutable_server": 12
         },
         "by_protocol": {
-          "ss": 422,
-          "vmess": 66,
-          "trojan": 7,
-          "anytls": 3,
-          "hy2": 2,
-          "shadowsocks": 2,
-          "vless": 1
+          "vmess": 30,
+          "ss": 22,
+          "vless": 5,
+          "socks": 4,
+          "hysteria2": 1,
+          "trojan": 1
         }
       },
       "singbox": {
-        "total": 915,
+        "total": 573,
         "by_reason": {
-          "invalid_server": 10,
-          "not_expressible": 413,
-          "unparsable": 480,
+          "invalid_server": 4,
+          "not_expressible": 513,
+          "unparsable": 44,
           "unroutable_server": 12
         },
         "by_protocol": {
-          "ss": 422,
-          "vless": 378,
-          "vmess": 95,
-          "trojan": 13,
-          "anytls": 3,
-          "hy2": 2,
-          "shadowsocks": 2
+          "vless": 444,
+          "vmess": 86,
+          "ss": 22,
+          "trojan": 16,
+          "socks": 4,
+          "hysteria2": 1
         }
       }
     },
     "heavy": {
       "clash": {
-        "total": 486,
+        "total": 48,
         "by_reason": {
-          "invalid_server": 6,
-          "not_expressible": 1,
-          "unparsable": 477,
+          "not_expressible": 3,
+          "unparsable": 43,
           "unroutable_server": 2
         },
         "by_protocol": {
-          "ss": 422,
-          "vmess": 52,
-          "trojan": 7,
-          "hy2": 2,
-          "shadowsocks": 2,
-          "vless": 1
+          "ss": 22,
+          "vmess": 17,
+          "vless": 5,
+          "socks": 3,
+          "trojan": 1
         }
       },
       "singbox": {
-        "total": 858,
+        "total": 495,
         "by_reason": {
-          "invalid_server": 6,
-          "not_expressible": 373,
-          "unparsable": 477,
+          "not_expressible": 450,
+          "unparsable": 43,
           "unroutable_server": 2
         },
         "by_protocol": {
-          "ss": 422,
-          "vless": 361,
-          "vmess": 58,
-          "trojan": 13,
-          "hy2": 2,
-          "shadowsocks": 2
+          "vless": 433,
+          "ss": 22,
+          "vmess": 21,
+          "trojan": 16,
+          "socks": 3
         }
       }
     },
     "light": {
       "clash": {
-        "total": 17,
+        "total": 16,
         "by_reason": {
           "invalid_server": 4,
-          "unparsable": 3,
+          "unparsable": 2,
           "unroutable_server": 10
         },
         "by_protocol": {
           "vmess": 14,
-          "anytls": 3
+          "hysteria2": 1,
+          "socks": 1
         }
       },
       "singbox": {
-        "total": 86,
+        "total": 110,
         "by_reason": {
           "invalid_server": 4,
-          "not_expressible": 69,
-          "unparsable": 3,
+          "not_expressible": 94,
+          "unparsable": 2,
           "unroutable_server": 10
         },
         "by_protocol": {
-          "vmess": 43,
-          "vless": 40,
-          "anytls": 3
+          "vmess": 70,
+          "vless": 38,
+          "hysteria2": 1,
+          "socks": 1
         }
       }
     }
@@ -330,70 +326,70 @@
   "converter_gate": {},
   "geo": {
     "db_loaded": 1,
-    "by_ip_literal": 4426,
-    "unknown_ip_literal": 3,
-    "by_dns": 2042,
-    "dns_failed": 374,
-    "unknown_after_dns": 6,
+    "by_ip_literal": 3811,
+    "unknown_ip_literal": 2,
+    "by_dns": 1406,
+    "dns_failed": 665,
+    "unknown_after_dns": 16,
     "skipped_no_db": 0,
-    "hosts_resolved": 6468,
-    "hosts_unknown": 383
+    "hosts_resolved": 5217,
+    "hosts_unknown": 683
   },
   "cascade": {
     "exit_country": {
-      "colo": "ORD",
+      "colo": "LAX",
       "loc": "US",
       "source": "https://cp.cloudflare.com/cdn-cgi/trace"
     },
     "layers": {
       "l0_l1": {
-        "in": 12304,
-        "out": 11802,
+        "in": 9686,
+        "out": 9622,
         "dropped": {
-          "unparsable": 480,
-          "invalid_port": 7,
-          "invalid_uuid": 0,
+          "unparsable": 44,
+          "invalid_port": 1,
+          "invalid_uuid": 4,
           "unroutable_server": 12,
           "invalid_server": 3
         },
-        "endpoints_unique": 7548,
-        "dedup_saving_pct": 36.04,
-        "seconds": 0.48
+        "endpoints_unique": 6479,
+        "dedup_saving_pct": 32.66,
+        "seconds": 0.34
       },
       "l2": {
-        "in": 11802,
-        "out": 9353,
-        "open_pct": 79.25,
-        "open_pct_of_raw_input": 76.02,
-        "dns_failed": 363,
-        "dns_seconds": 16.74,
-        "tcp_seconds": 7.23,
+        "in": 9622,
+        "out": 5110,
+        "open_pct": 53.11,
+        "open_pct_of_raw_input": 52.76,
+        "dns_failed": 655,
+        "dns_seconds": 14.44,
+        "tcp_seconds": 9.71,
         "fd_before": 6,
         "fd_after": 6,
-        "seconds": 24.5
+        "seconds": 24.52
       },
       "l3": {
-        "in": 9353,
+        "in": 5110,
         "rounds": 3,
         "per_run_ok": [
-          2639,
-          2706,
-          2724
+          829,
+          809,
+          843
         ],
-        "ever_ok": 3055,
-        "stable": 2244,
-        "flaky_pct": 26.55,
-        "seconds": 257.29
+        "ever_ok": 996,
+        "stable": 640,
+        "flaky_pct": 35.74,
+        "seconds": 177.86
       }
     },
     "buckets": {
-      "verified": 2244,
-      "fast": 1488,
-      "secure": 1509,
+      "verified": 640,
+      "fast": 501,
+      "secure": 307,
       "top": 100,
       "top_short_by": 0,
       "fast_threshold_ms": 800
     },
-    "total_seconds": 283.75
+    "total_seconds": 203.06
   }
 }

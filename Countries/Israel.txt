@@ -1,0 +1,12 @@
+#profile-title: @Raydikalx — ISRAEL (IL)
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/raydikalx
+#profile-web-page-url: https://github.com/0xRadikal/Free-v2ray-Configs
+# @Raydikalx — ISRAEL (IL) — 3 configs
+# source: verified/ — every config passed a real proxied request in ALL L3 rounds
+# location: GeoIP (DB-IP Country Lite) on the real network address of the server
+# note: this is where the SERVER is, not necessarily where your traffic exits
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@bd09cbr.nl10.hopnode.icu:25360?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k&security=reality&sid=4a32765e4de4cfc9&sni=bd09cbr.nl10.hopnode.icu&type=tcp#IL 🇮🇱 | @Raydikalx | 8C74B9
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@ab9f61x.de27.hopnode.icu:443?encryption=none&fp=&mode=auto&path=/cc16e528cd9d&pbk=dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s&security=reality&sid=e7679b0c4e887974&sni=ab9f61x.de27.hopnode.icu&type=xhttp#IL 🇮🇱 | @Raydikalx | 1F71AA
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@c3c488t.de27.hopnode.icu:443?security=reality&encryption=none&pbk=Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg&host=c3c488t.de27.hopnode.icu&headerType=none&fp=chrome&type=tcp&sni=c3c488t.de27.hopnode.icu&sid=755b0495328ac861#IL 🇮🇱 | @Raydikalx | 4EE406
